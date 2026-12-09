@@ -1,0 +1,52 @@
+[
+  {
+    "name": "nw_scaled_h1",
+    "time": "2026-12-10T01:38:32",
+    "params": {
+      "bandwidth": 1.0,
+      "scale": true
+    },
+    "metrics": {
+      "MAE_cv": 34538.8112,
+      "R2_cv": 0.7069
+    }
+  },
+  {
+    "name": "nw_grid_best",
+    "time": "2026-12-10T01:38:34",
+    "params": {
+      "bandwidth": 0.8,
+      "kernel": "gaussian"
+    },
+    "metrics": {
+      "MAE_cv": 32645.3445
+    }
+  },
+  {
+    "name": "test_Надарая — Ватсон",
+    "time": "2026-12-10T01:38:36",
+    "params": {},
+    "metrics": {
+      "MAE_test": 33350.9769,
+      "R2_test": 0.7717
+    }
+  },
+  {
+    "name": "test_kNN",
+    "time": "2026-12-10T01:38:36",
+    "params": {},
+    "metrics": {
+      "MAE_test": 32333.7837,
+      "R2_test": 0.7835
+    }
+  },
+  {
+    "name": "test_Линейная регрессия",
+    "time": "2026-12-10T01:38:36",
+    "params": {},
+    "metrics": {
+      "MAE_test": 24969.7103,
+      "R2_test": 0.8709
+    }
+  }
+]
