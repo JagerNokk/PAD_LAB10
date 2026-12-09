@@ -61,5 +61,45 @@
       "MAE": 33350.9769,
       "R2": 0.7717
     }
+  },
+  {
+    "name": "nw_photos_grid_best",
+    "time": "2026-12-10T01:39:01",
+    "params": {
+      "bandwidth": 0.8,
+      "kernel": "gaussian"
+    },
+    "metrics": {
+      "MAE_cv": 33700.3844
+    }
+  },
+  {
+    "name": "test_nw_photos",
+    "time": "2026-12-10T01:39:01",
+    "params": {
+      "bandwidth": 0.8,
+      "kernel": "gaussian"
+    },
+    "metrics": {
+      "MAE_test": 34659.2398,
+      "R2_test": 0.7617
+    }
+  },
+  {
+    "name": "linear_cv_photos",
+    "time": "2026-12-10T01:39:01",
+    "params": {},
+    "metrics": {
+      "MAE_cv": 24936.5474
+    }
+  },
+  {
+    "name": "test_linear_photos",
+    "time": "2026-12-10T01:39:01",
+    "params": {},
+    "metrics": {
+      "MAE_test": 24859.37,
+      "R2_test": 0.871
+    }
   }
 ]
