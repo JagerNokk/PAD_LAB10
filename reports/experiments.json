@@ -48,5 +48,18 @@
       "MAE_test": 24969.7103,
       "R2_test": 0.8709
     }
+  },
+  {
+    "name": "train.py",
+    "time": "2026-12-10T01:38:45",
+    "params": {
+      "data": "data/astana_rent_class.csv",
+      "kernel": "gaussian",
+      "bandwidth": 0.8
+    },
+    "metrics": {
+      "MAE": 33350.9769,
+      "R2": 0.7717
+    }
   }
 ]
